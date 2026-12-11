@@ -13,7 +13,8 @@ I build computer-vision and AI systems end to end, from training the model to a 
 | [nova-companion-robot](https://github.com/petergeo55/nova-companion-robot) | Offline Arabic voice companion robot on Raspberry Pi | Wake word, Whisper, local LLM, emotional memory, animated face |
 | [sca-summer-training](https://github.com/petergeo55/sca-summer-training) | Suez Canal Authority summer training (97/100) | Flutter TaskFlow app, PyTorch CNN 95.56%, IDDCS document AI |
 | [subtrack](https://github.com/petergeo55/subtrack) | Offline-first subscription manager for Android | Flutter, SQLite, Arabic/English RTL, reminders, insights |
-| [7arefy](https://github.com/petergeo55/7arefy) · [engimart](https://github.com/petergeo55/engimart) | Marketplace mobile apps | React Native (Expo), Node.js, PostgreSQL / MongoDB |
+| [7arefy](https://github.com/petergeo55/7arefy) | Home-services app connecting customers with skilled workers in Egypt | Smart worker ranking, real-time chat (Socket.io), bookings; React Native, Node.js, PostgreSQL |
+| [engimart](https://github.com/petergeo55/engimart) | Marketplace app for engineering tools | Admin/vendor/customer roles, cart, orders; React Native, Express, MongoDB |
 
 ## Tools
 
